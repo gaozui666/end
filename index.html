@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鄞州区2026年小学毕业考成绩查询</title>
+    <style>
+        /* ===== 老旧复古风格 ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: '宋体', 'SimSun', 'Microsoft YaHei', serif;
+            background: #c0c0c0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 20px;
+            padding-bottom: 40px;
+            background-image: 
+                linear-gradient(rgba(192, 192, 192, 0.3) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(192, 192, 192, 0.3) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        /* ===== 顶部 ===== */
+        .header {
+            width: 100%;
+            max-width: 780px;
+            background: linear-gradient(180deg, #1a3a7a 0%, #0a2a5a 100%);
+            padding: 12px 20px;
+            border: 3px outset #4a6a9a;
+            border-radius: 4px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-logo {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #fff;
+            font-weight: 700;
+            border: 2px solid #f1c40f;
+            font-family: 'Impact', sans-serif;
+            text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+        }
+
+        .header-title {
+            color: #f1c40f;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-family: '黑体', 'SimHei', sans-serif;
+        }
+
+        .header-sub {
+            color: #8ab4f8;
+            font-size: 13px;
+            margin-left: 6px;
+            font-family: '宋体', serif;
+        }
+
+        .header-badge {
+            background: linear-gradient(180deg, #f1c40f, #d4a800);
+            color: #1a2a4a;
+            padding: 3px 16px;
+            border-radius: 2px;
+            font-size: 13px;
+            font-weight: 700;
+            border: 2px outset #f39c12;
+            font-family: '黑体', sans-serif;
+        }
+
+        /* ===== 主卡片 ===== */
+        .card {
+            background: #e8e8e8;
+            border: 4px outset #b0b0b0;
+            border-radius: 6px;
+            padding: 28px 30px 24px;
+            max-width: 480px;
+            width: 100%;
+            box-shadow: 
+                8px 8px 0 rgba(0,0,0,0.2),
+                inset 0 0 0 2px #f0f0f0;
+            position: relative;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            right: 4px;
+            bottom: 4px;
+            border: 1px solid #d0d0d0;
+            pointer-events: none;
+            border-radius: 2px;
+        }
+
+        .card-title {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a2a4a;
+            letter-spacing: 4px;
+            font-family: '黑体', 'SimHei', sans-serif;
+            border-bottom: 3px double #8a8a8a;
+            padding-bottom: 10px;
+            margin-bottom: 18px;
+        }
+
+        .card-title small {
+            display: block;
+            font-size: 13px;
+            font-weight: 400;
+            color: #5a5a5a;
+            margin-top: 4px;
+            letter-spacing: 2px;
+            font-family: '宋体', serif;
+        }
+
+        .divider {
+            height: 2px;
+            background: repeating-linear-gradient(90deg, #8a8a8a, #8a8a8a 8px, transparent 8px, transparent 12px);
+            margin: 10px 0 18px;
+        }
+
+        /* ===== 表单 ===== */
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a2a4a;
+            margin-bottom: 4px;
+            font-family: '宋体', serif;
+            letter-spacing: 1px;
+        }
+
+        .form-group label .required {
+            color: #c0392b;
+            margin-left: 2px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 3px inset #9a9a9a;
+            border-radius: 2px;
+            font-size: 16px;
+            background: #f8f8f8;
+            font-family: '宋体', serif;
+            transition: all 0.2s;
+            color: #1a2a4a;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #1a3a7a;
+            background: #ffffff;
+            border-style: solid;
+        }
+
+        .form-group input::placeholder {
+            color: #9a9a9a;
+            font-size: 14px;
+        }
+
+        .form-group .error-hint {
+            font-size: 12px;
+            color: #c0392b;
+            margin-top: 3px;
+            display: none;
+            font-family: '宋体', serif;
+        }
+
+        .form-group .error-hint.show {
+            display: block;
+        }
+
+        .form-group input.error {
+            border-color: #c0392b;
+            background: #fff0f0;
+        }
+
+        /* ===== 验证码 ===== */
+        .captcha-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .captcha-row input {
+            flex: 1;
+        }
+
+        .captcha-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .captcha-image {
+            background: linear-gradient(135deg, #d4dce8, #b8c4d4);
+            padding: 8px 14px;
+            border-radius: 3px;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 6px;
+            font-family: 'Courier New', 'Consolas', monospace;
+            color: #1a3a6a;
+            min-width: 90px;
+            text-align: center;
+            user-select: none;
+            border: 3px inset #9a9a9a;
+            cursor: pointer;
+            transition: all 0.2s;
+            line-height: 1.4;
+            text-shadow: 1px 1px 0 rgba(255,255,255,0.5);
+        }
+
+        .captcha-image:hover {
+            border-color: #1a3a7a;
+            background: #c8d4e0;
+        }
+
+        .captcha-refresh {
+            background: #d0d0d0;
+            border: 3px outset #b0b0b0;
+            border-radius: 3px;
+            font-size: 20px;
+            cursor: pointer;
+            color: #2a3a5a;
+            padding: 4px 10px;
+            font-weight: 700;
+            transition: all 0.2s;
+            font-family: '宋体', serif;
+        }
+
+        .captcha-refresh:hover {
+            background: #b8b8b8;
+            border-color: #8a8a8a;
+        }
+
+        .captcha-refresh:active {
+            border-style: inset;
+        }
+
+        .captcha-hint {
+            font-size: 11px;
+            color: #7a7a7a;
+            margin-top: 4px;
+            font-family: '宋体', serif;
+        }
+
+        /* ===== 按钮 ===== */
+        .btn-query {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(180deg, #4a7ab0, #1a3a7a);
+            color: #fff;
+            border: 4px outset #3a6a9a;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            letter-spacing: 4px;
+            font-family: '黑体', 'SimHei', sans-serif;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            margin-top: 4px;
+        }
+
+        .btn-query:hover {
+            background: linear-gradient(180deg, #5a8ac0, #2a4a8a);
+            transform: scale(1.01);
+        }
+
+        .btn-query:active {
+            border-style: inset;
+            transform: scale(0.98);
+        }
+
+        .btn-query:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        /* ===== 结果区域 ===== */
+        #result {
+            margin-top: 20px;
+            border-radius: 3px;
+            padding: 18px 20px 16px;
+            display: none;
+            border: 3px inset #b0b0b0;
+            background: #f0f0f0;
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #result.show {
+            display: block;
+        }
+
+        #result.success {
+            border-left: 6px solid #2ecc71;
+        }
+
+        #result.error {
+            border-left: 6px solid #c0392b;
+        }
+
+        #result .stu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #c8c8c8;
+        }
+
+        #result .stu-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a2a4a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: '黑体', sans-serif;
+        }
+
+        #result .stu-name .gender-tag {
+            font-size: 12px;
+            padding: 2px 12px;
+            border-radius: 2px;
+            font-weight: 700;
+            border: 1px solid #8a8a8a;
+        }
+
+        #result .stu-name .gender-tag.male {
+            background: #c8d8f0;
+            color: #1a3a7a;
+        }
+
+        #result .stu-name .gender-tag.female {
+            background: #f0c8d8;
+            color: #8a2a5a;
+        }
+
+        #result .stu-id {
+            color: #5a5a5a;
+            font-size: 13px;
+            background: #d8d8d8;
+            padding: 3px 12px;
+            border-radius: 2px;
+            border: 1px solid #b0b0b0;
+            font-family: '宋体', serif;
+        }
+
+        .score-grid {
+            margin-top: 14px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+        }
+
+        .score-item {
+            background: #f8f8f8;
+            border-radius: 2px;
+            padding: 12px 6px;
+            text-align: center;
+            border: 2px inset #d0d0d0;
+        }
+
+        .score-item .label {
+            font-size: 12px;
+            color: #5a5a5a;
+            font-weight: 600;
+            font-family: '宋体', serif;
+        }
+
+        .score-item .value {
+            font-size: 26px;
+            font-weight: 700;
+            margin-top: 2px;
+            font-family: 'Impact', 'Arial', sans-serif;
+        }
+
+        .score-item .value.a {
+            color: #27ae60;
+        }
+        .score-item .value.b {
+            color: #f39c12;
+        }
+        .score-item .value.c {
+            color: #c0392b;
+        }
+
+        .score-item .level-text {
+            font-size: 11px;
+            color: #7a7a7a;
+            margin-top: 2px;
+            font-family: '宋体', serif;
+        }
+
+        .total-row {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 3px double #b0b0b0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #e8e8e8;
+            padding: 12px 16px;
+            border-radius: 2px;
+            border: 2px inset #d0d0d0;
+        }
+
+        .total-row .label {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1a2a4a;
+            font-family: '黑体', sans-serif;
+        }
+
+        .total-row .value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a3a7a;
+            font-family: 'Impact', 'Arial', sans-serif;
+        }
+
+        .total-row .rank {
+            font-size: 12px;
+            color: #5a5a5a;
+            font-weight: 400;
+            font-family: '宋体', serif;
+        }
+
+        .rank-badge {
+            display: inline-block;
+            padding: 2px 14px;
+            border-radius: 2px;
+            font-size: 12px;
+            font-weight: 700;
+            border: 1px solid #8a8a8a;
+        }
+
+        .rank-badge.excellent {
+            background: #d4edda;
+            color: #155724;
+        }
+        .rank-badge.good {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .rank-badge.average {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .footer-note {
+            margin-top: 18px;
+            text-align: center;
+            font-size: 11px;
+            color: #7a7a7a;
+            line-height: 1.8;
+            font-family: '宋体', serif;
+            border-top: 2px solid #c8c8c8;
+            padding-top: 14px;
+        }
+
+        .footer-note span {
+            display: inline-block;
+            margin: 0 4px;
+        }
+
+        /* ===== 已保存提示 ===== */
+        .saved-badge {
+            display: inline-block;
+            background: #27ae60;
+            color: #fff;
+            padding: 2px 12px;
+            border-radius: 2px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-left: 8px;
+            border: 1px solid #1a7a3a;
+            font-family: '宋体', serif;
+        }
+
+        /* ===== 响应式 ===== */
+        @media (max-width: 540px) {
+            body {
+                padding-top: 10px;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+
+            .card {
+                padding: 18px 14px 16px;
+            }
+
+            .header {
+                padding: 8px 12px;
+            }
+
+            .header-title {
+                font-size: 16px;
+                letter-spacing: 1px;
+            }
+            .header-sub {
+                font-size: 11px;
+                display: none;
+            }
+            .header-badge {
+                font-size: 11px;
+                padding: 2px 10px;
+            }
+
+            .score-grid {
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 4px;
+            }
+
+            .score-item .value {
+                font-size: 20px;
+            }
+
+            .captcha-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .captcha-box {
+                justify-content: center;
+            }
+
+            #result .stu-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
+
+            #result .stu-name {
+                font-size: 17px;
+            }
+
+            .total-row .value {
+                font-size: 22px;
+            }
+
+            .card-title {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-inner">
+            <div class="header-left">
+                <div class="header-logo">甬</div>
+                <span class="header-title">鄞州教育</span>
+                <span class="header-sub">| 成绩查询系统</span>
+            </div>
+            <span class="header-badge">2026 毕业考</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-title">
+            📋 小学毕业考成绩查询
+            <small>Ningbo Yinzhou District · 2026</small>
+        </div>
+        <div class="divider"></div>
+
+        <div class="form-group">
+            <label>👤 学生姓名 <span class="required">*</span></label>
+            <input type="text" id="studentName" placeholder="请输入姓名（2-10个汉字）" maxlength="10" autofocus>
+            <div class="error-hint" id="nameError">⚠️ 请输入2-10个汉字</div>
+        </div>
+
+        <div class="form-group">
+            <label>🔢 学号 <span class="required">*</span></label>
+            <input type="text" id="studentId" placeholder="请输入学号（1-99）" maxlength="2">
+            <div class="error-hint" id="idError">⚠️ 请输入1-99之间的数字</div>
+        </div>
+
+        <div class="form-group">
+            <label>🔐 验证码 <span class="required">*</span></label>
+            <div class="captcha-row">
+                <input type="text" id="captchaInput" placeholder="请输入图片中的数字" maxlength="4" autocomplete="off">
+                <div class="captcha-box">
+                    <span class="captcha-image" id="captchaImage" onclick="refreshCaptcha()" title="点击刷新验证码"></span>
+                    <button class="captcha-refresh" onclick="refreshCaptcha()" title="刷新验证码">⟳</button>
+                </div>
+            </div>
+            <div class="captcha-hint">💡 点击图片或刷新按钮可更换验证码</div>
+        </div>
+
+        <button class="btn-query" id="queryBtn" onclick="queryScore()">🔍 查 询 成 绩</button>
+
+        <div id="result"></div>
+
+        <div class="footer-note">
+            <span>📌 每次查询自动保存成绩</span>
+            <span>|</span>
+            <span>🔄 再次查询显示已保存成绩</span>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================
+        // 1. 数据存储（localStorage）
+        // ============================================================
+
+        const STORAGE_KEY = 'old_scores_data';
+
+        // 获取所有数据
+        function getData() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    return JSON.parse(raw);
+                }
+            } catch (e) {}
+            return {};
+        }
+
+        // 保存数据
+        function saveData(data) {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        }
+
+        // 获取或生成成绩
+        function getOrCreateScore(name, id) {
+            const key = name + '|' + id;
+            const data = getData();
+
+            if (data[key]) {
+                // 已有成绩，直接返回
+                return data[key];
+            }
+
+            // 生成新成绩
+            const gender = detectGender(name);
+            const chinese = randomScore();
+            const math = randomScore();
+            const english = randomScore();
+            const total = chinese + math + english;
+
+            const result = {
+                gender: gender,
+                chinese: chinese,
+                math: math,
+                english: english,
+                total: total,
+                created: new Date().toLocaleString('zh-CN')
+            };
+
+            // 保存
+            data[key] = result;
+            saveData(data);
+
+            return result;
+        }
+
+        // ============================================================
+        // 2. 性别判断
+        // ============================================================
+
+        const FEMALE_ENDINGS = ['芳', '敏', '静', '丽', '艳', '娜', '慧', '雪', '宁', '瑶', '琪', '琳', '欣', '怡', '涵', '萱', '萍',
+            '红', '英', '兰', '凤', '珍', '珠', '花', '梅', '香', '秀', '娟', '霞', '云', '燕', '春', '玉', '琴', '素', '清', '文', '美',
+            '玲', '莉', '婷', '芬', '菁', '颖', '倩', '洁', '莹', '晶', '丹', '彤', '妍', '娜', '萌', '露', '雨', '雪', '月', '华', '瑞',
+            '心', '怡', '萱', '瑶', '琪', '琳', '萌', '柠', '檬', '甜', '蜜', '柔', '情', '韵', '雅', '诗', '涵', '睿', '希', '子涵',
+            '梓涵', '一诺', '欣怡', '雨桐', '思涵', '梦瑶', '梓萱', '晨曦', '语嫣', '若曦', '婉清', '诗涵', '静怡', '雅婷', '心怡', '子萱',
+            '欣妍', '语彤', '可欣', '乐瑶', '瑾瑜'
+        ];
+
+        const MALE_ENDINGS = ['伟', '强', '磊', '洋', '勇', '杰', '军', '涛', '超', '明', '浩', '宇', '轩', '泽', '瑞', '晨', '曦',
+            '博', '文', '昊', '然', '奕', '鸣', '恩', '承', '希', '俊', '豪', '龙', '虎', '彪', '刚', '毅', '恒', '志', '国', '建', '平',
+            '峰', '辉', '光', '华', '富', '贵', '荣', '昌', '盛', '兴', '达', '清', '源', '涵', '睿', '哲', '明', '阳', '东', '海', '天',
+            '翔', '飞', '云', '林', '森', '柏', '松', '竹', '梅', '兰', '玉', '金', '银', '宝', '贝', '航', '宇', '辰', '凯', '锋', '利',
+            '浩宇', '子轩', '梓轩', '宇航', '博文', '昊然', '奕鸣', '瑞恩', '晨曦', '泽宇', '轩宇', '浩然', '俊豪', '志远', '明辉', '建国',
+            '文博'
+        ];
+
+        function detectGender(name) {
+            if (!name) return 'unknown';
+            if (FEMALE_ENDINGS.includes(name)) return 'female';
+            if (MALE_ENDINGS.includes(name)) return 'male';
+
+            for (let char of FEMALE_ENDINGS) {
+                if (name.includes(char)) return 'female';
+            }
+            for (let char of MALE_ENDINGS) {
+                if (name.includes(char)) return 'male';
+            }
+
+            const lastChar = name.charAt(name.length - 1);
+            if (FEMALE_ENDINGS.includes(lastChar)) return 'female';
+            if (MALE_ENDINGS.includes(lastChar)) return 'male';
+
+            return Math.random() > 0.5 ? 'male' : 'female';
+        }
+
+        // ============================================================
+        // 3. 随机成绩
+        // ============================================================
+
+        function randomScore() {
+            const r = Math.random();
+            if (r < 0.3) return 95 + Math.floor(Math.random() * 6);
+            if (r < 0.65) return 88 + Math.floor(Math.random() * 7);
+            if (r < 0.9) return 80 + Math.floor(Math.random() * 8);
+            return 70 + Math.floor(Math.random() * 10);
+        }
+
+        // ============================================================
+        // 4. 验证码
+        // ============================================================
+
+        let currentCaptcha = '';
+
+        function generateCaptcha() {
+            let code = '';
+            for (let i = 0; i < 4; i++) {
+                code += Math.floor(Math.random() * 10);
+            }
+            return code;
+        }
+
+        function renderCaptcha(code) {
+            const el = document.getElementById('captchaImage');
+            const colors = ['#1a3a6a', '#2d5fc1', '#8a2a4a', '#2a6a3a', '#6a4a2a', '#4a2a6a'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+
+            const digits = code.split('');
+            const html = digits.map((d, i) => {
+                const rot = (Math.random() - 0.5) * 10;
+                return `<span style="display:inline-block;transform:rotate(${rot}deg);">${d}</span>`;
+            }).join(' ');
+
+            el.innerHTML = html;
+            el.style.color = color;
+            currentCaptcha = code;
+        }
+
+        function refreshCaptcha() {
+            const code = generateCaptcha();
+            renderCaptcha(code);
+            document.getElementById('captchaInput').value = '';
+            document.getElementById('captchaInput').focus();
+        }
+
+        // ============================================================
+        // 5. 输入验证
+        // ============================================================
+
+        function validateName(name) {
+            return /^[\u4e00-\u9fa5]{2,10}$/.test(name);
+        }
+
+        function validateId(id) {
+            const num = parseInt(id);
+            return /^\d{1,2}$/.test(id) && num >= 1 && num <= 99;
+        }
+
+        // 实时验证
+        document.getElementById('studentName').addEventListener('input', function() {
+            const val = this.value.trim();
+            const errorEl = document.getElementById('nameError');
+            if (val && !validateName(val)) {
+                this.classList.add('error');
+                errorEl.classList.add('show');
+            } else {
+                this.classList.remove('error');
+                errorEl.classList.remove('show');
+            }
+        });
+
+        document.getElementById('studentId').addEventListener('input', function() {
+            const val = this.value.trim();
+            const errorEl = document.getElementById('idError');
+            if (val && !validateId(val)) {
+                this.classList.add('error');
+                errorEl.classList.add('show');
+            } else {
+                this.classList.remove('error');
+                errorEl.classList.remove('show');
+            }
+        });
+
+        // ============================================================
+        // 6. 查询逻辑
+        // ============================================================
+
+        async function queryScore() {
+            const name = document.getElementById('studentName').value.trim();
+            const id = document.getElementById('studentId').value.trim();
+            const captcha = document.getElementById('captchaInput').value.trim();
+            const resultDiv = document.getElementById('result');
+            const btn = document.getElementById('queryBtn');
+
+            // ===== 验证 =====
+            let hasError = false;
+
+            if (!name) {
+                document.getElementById('studentName').classList.add('error');
+                document.getElementById('nameError').textContent = '⚠️ 请输入姓名';
+                document.getElementById('nameError').classList.add('show');
+                hasError = true;
+            } else if (!validateName(name)) {
+                document.getElementById('studentName').classList.add('error');
+                document.getElementById('nameError').textContent = '⚠️ 请输入2-10个汉字';
+                document.getElementById('nameError').classList.add('show');
+                hasError = true;
+            } else {
+                document.getElementById('studentName').classList.remove('error');
+                document.getElementById('nameError').classList.remove('show');
+            }
+
+            if (!id) {
+                document.getElementById('studentId').classList.add('error');
+                document.getElementById('idError').textContent = '⚠️ 请输入学号';
+                document.getElementById('idError').classList.add('show');
+                hasError = true;
+            } else if (!validateId(id)) {
+                document.getElementById('studentId').classList.add('error');
+                document.getElementById('idError').textContent = '⚠️ 请输入1-99之间的数字';
+                document.getElementById('idError').classList.add('show');
+                hasError = true;
+            } else {
+                document.getElementById('studentId').classList.remove('error');
+                document.getElementById('idError').classList.remove('show');
+            }
+
+            if (!captcha) {
+                resultDiv.className = 'show error';
+                resultDiv.innerHTML = '⚠️ 请输入验证码';
+                return;
+            }
+
+            if (captcha !== currentCaptcha) {
+                resultDiv.className = 'show error';
+                resultDiv.innerHTML = '❌ 验证码错误，请重新输入';
+                refreshCaptcha();
+                return;
+            }
+
+            if (hasError) {
+                resultDiv.className = 'show error';
+                resultDiv.innerHTML = '⚠️ 请正确填写所有信息后再查询';
+                return;
+            }
+
+            // ===== 查询/生成成绩 =====
+            btn.disabled = true;
+            btn.innerHTML = '⏳ 查询中...';
+
+            resultDiv.className = 'show';
+            resultDiv.innerHTML = '<div style="text-align:center;color:#5a5a5a;padding:16px;">⏳ 正在查询成绩，请稍候...</div>';
+
+            await new Promise(resolve => setTimeout(resolve, 500));
+
+            try {
+                // 获取或生成成绩
+                const result = getOrCreateScore(name, id);
+                const gender = result.gender;
+                const isNew = !result._existing;
+
+                // ===== 显示结果 =====
+                const getLevel = (score) => {
+                    if (score >= 90) return 'a';
+                    if (score >= 80) return 'b';
+                    return 'c';
+                };
+
+                const getLevelText = (score) => {
+                    if (score >= 95) return '🏆 卓越';
+                    if (score >= 90) return '✨ 优秀';
+                    if (score >= 80) return '👍 良好';
+                    if (score >= 70) return '📖 及格';
+                    return '💪 加油';
+                };
+
+                const getRank = (total) => {
+                    if (total >= 270) return { text: '🏆 卓越学霸', cls: 'excellent' };
+                    if (total >= 240) return { text: '⭐ 优秀学生', cls: 'excellent' };
+                    if (total >= 210) return { text: '📚 良好表现', cls: 'good' };
+                    return { text: '📖 继续加油', cls: 'average' };
+                };
+
+                const rank = getRank(result.total);
+
+                const genderMap = {
+                    'male': { emoji: '👦', label: '男生', cls: 'male' },
+                    'female': { emoji: '👧', label: '女生', cls: 'female' },
+                    'unknown': { emoji: '👤', label: '同学', cls: '' }
+                };
+                const genderInfo = genderMap[gender] || genderMap['unknown'];
+
+                const savedBadge = !isNew ? '<span class="saved-badge">💾 已保存</span>' : '';
+
+                resultDiv.className = 'show success';
+                resultDiv.innerHTML = `
+                    <div class="stu-header">
+                        <div class="stu-name">
+                            ${name}
+                            <span class="gender-tag ${genderInfo.cls}">${genderInfo.emoji} ${genderInfo.label}</span>
+                            ${savedBadge}
+                        </div>
+                        <span class="stu-id">📌 第 ${id} 号</span>
+                    </div>
+                    <div style="font-size:12px;color:#7a7a7a;margin-top:4px;font-family:'宋体',serif;">
+                        📅 ${result.created || new Date().toLocaleString('zh-CN')}
+                        ${!isNew ? ' · 已保存成绩' : ' · 新生成成绩'}
+                    </div>
+                    <div class="score-grid">
+                        <div class="score-item">
+                            <div class="label">📖 语文</div>
+                            <div class="value ${getLevel(result.chinese)}">${result.chinese}</div>
+                            <div class="level-text">${getLevelText(result.chinese)}</div>
+                        </div>
+                        <div class="score-item">
+                            <div class="label">📐 数学</div>
+                            <div class="value ${getLevel(result.math)}">${result.math}</div>
+                            <div class="level-text">${getLevelText(result.math)}</div>
+                        </div>
+                        <div class="score-item">
+                            <div class="label">🌍 英语</div>
+                            <div class="value ${getLevel(result.english)}">${result.english}</div>
+                            <div class="level-text">${getLevelText(result.english)}</div>
+                        </div>
+                    </div>
+                    <div class="total-row">
+                        <div>
+                            <span class="label">📊 总 分</span>
+                            <span class="rank" style="margin-left:10px;">
+                                <span class="rank-badge ${rank.cls}">${rank.text}</span>
+                            </span>
+                        </div>
+                        <span class="value">${result.total}</span>
+                    </div>
+                `;
+
+                // 刷新验证码
+                refreshCaptcha();
+
+            } catch (e) {
+                resultDiv.className = 'show error';
+                resultDiv.innerHTML = '⚠️ 查询失败，请稍后重试';
+                console.error(e);
+            }
+
+            btn.disabled = false;
+            btn.innerHTML = '🔍 查 询 成 绩';
+        }
+
+        // ============================================================
+        // 7. 快捷键
+        // ============================================================
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                const active = document.activeElement;
+                if (active && (active.id === 'studentName' || active.id === 'studentId' || active.id === 'captchaInput')) {
+                    queryScore();
+                }
+            }
+        });
+
+        // ============================================================
+        // 8. 初始化
+        // ============================================================
+
+        document.addEventListener('DOMContentLoaded', function() {
+            refreshCaptcha();
+            document.getElementById('studentName').focus();
+
+            // 统计当前已保存数据
+            const data = getData();
+            const count = Object.keys(data).length;
+            console.log('📊 已保存 ' + count + ' 条成绩数据');
+        });
+    </script>
+
+</body>
+</html>
